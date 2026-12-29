@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+test-results
+playwright-report
+# Personal details never belong in this public repository
+*.local.json
+personal/
